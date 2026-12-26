@@ -1,0 +1,48 @@
+import { GameLevel } from '../types';
+
+export const OFFICIAL_LEVELS: GameLevel[] = [
+  {
+    id: 'official_1',
+    name: 'Stereo React',
+    author: 'RobTopClone',
+    difficulty: 'Easy',
+    bpm: 128,
+    bgColor: '#0f172a',
+    groundColor: '#1e293b',
+    isOfficial: true,
+    objects: [
+      { id: '1', type: 'spike', x: 10, y: 0 },
+      { id: '2', type: 'block', x: 16, y: 0 },
+      { id: '3', type: 'block', x: 17, y: 0 },
+      { id: '4', type: 'block', x: 18, y: 1 },
+      { id: '5', type: 'spike', x: 24, y: 0 },
+      { id: '6', type: 'pad_yellow', x: 30, y: 0 },
+      { id: '7', type: 'block', x: 34, y: 2 },
+      { id: '8', type: 'portal_ship', x: 40, y: 1 },
+      { id: '9', type: 'block', x: 48, y: 0 },
+      { id: '10', type: 'block', x: 48, y: 5 },
+      { id: '11', type: 'portal_cube', x: 56, y: 1 },
+      { id: '12', type: 'spike', x: 64, y: 0 },
+    ],
+  },
+  {
+    id: 'official_2',
+    name: 'Dash 2.2 Swing',
+    author: 'RobTopClone',
+    difficulty: 'Hard',
+    bpm: 140,
+    bgColor: '#1e1b4b',
+    groundColor: '#312e81',
+    isOfficial: true,
+    objects: [
+      { id: '1', type: 'orb_yellow', x: 8, y: 1 },
+      { id: '2', type: 'spike', x: 8, y: 0 },
+      { id: '3', type: 'portal_swing', x: 14, y: 1 },
+      { id: '4', type: 'spike', x: 20, y: 0 },
+      { id: '5', type: 'spike', x: 22, y: 5 },
+      { id: '6', type: 'trigger_reverse', x: 28, y: 1 },
+      { id: '7', type: 'portal_wave', x: 22, y: 2 },
+      { id: '8', type: 'spike', x: 15, y: 0 },
+    ],
+  },
+];
